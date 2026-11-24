@@ -331,11 +331,13 @@ Deferred items. None of these are v0 requirements; each needs its own specificat
 - Scheduled, credentialed agent runs in CI for the agent smoke checks.
 - A setup question for routing non-public material (commit, keep local, or private repository).
 - Word comment transfer from docx back into the source.
+- A rendering of the paper with every change since a milestone tag marked, as tracked changes in docx and as marked text in the PDF, for revised manuscripts. Until then, a marked version is made by comparing the milestone's docx with the current one in a word processor.
 - Automated isolation, de-identification tooling, and endpoint governance for sensitive data; the licensed-data and human-subjects modules.
 - The LLM-measurement module: versioned prompts, codebook, gold set, and an evaluation protocol for human agreement.
 - The timestamped analysis plan module: a plan snapshot recorded before analysis, with owner attestation, an optional external registration reference, the frozen commit, and deviations. It cannot by itself establish that outcomes were unseen.
 - The specifications and ML-experiments modules; the weekly digest and scheduled agent reviewers.
 - Zotero synchronization and full-text PDF retrieval.
+- An opt-in, network-dependent check, outside the default check run and CI, that looks up each `doi` entry (A8.2) and reports a DOI that does not resolve or whose registered title, year, or first author differs from the entry. Today only add-paper resolves a DOI; imported or hand-edited entries count as `doi` without a lookup.
 - Automated template updates (Copier or a three-way merge); v0 promises documented manual migration.
 - Adoption mode: adding the template's layers to an existing project without moving its files.
 - Windows support.
