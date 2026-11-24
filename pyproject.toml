@@ -4,7 +4,7 @@ version = "0.0.0"
 description = "Setup tooling for the research-starter project template."
 requires-python = ">=3.12"
 dependencies = [
-    "pypdf>=6.19.0",
+    "pypdf>=6.21.2",
     "ruamel-yaml>=0.19.1",
 ]
 
