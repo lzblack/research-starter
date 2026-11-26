@@ -329,10 +329,13 @@ Deferred items. None of these are v0 requirements; each needs its own specificat
 - Automated archival of milestone releases (Zenodo integration).
 - Automatic handoff hooks (session-end or pre-compaction).
 - Scheduled, credentialed agent runs in CI for the agent smoke checks.
+- Skill trigger scenarios in the agent smoke checks: for each skill, one prompt that should invoke it, the expected behavior, and one prompt that should not.
+- A reviewer mode that calls the other tested agent's CLI from inside a session, read-only and keeping only its final answer, so a second model family (section 19) is one command away.
 - A setup question for routing non-public material (commit, keep local, or private repository).
 - Word comment transfer from docx back into the source.
 - A rendering of the paper with every change since a milestone tag marked, as tracked changes in docx and as marked text in the PDF, for revised manuscripts. Until then, a marked version is made by comparing the milestone's docx with the current one in a word processor.
 - Automated isolation, de-identification tooling, and endpoint governance for sensitive data; the licensed-data and human-subjects modules.
+- A data-check skill, run on a new dataset and after each merge, filter, or reshape, that reports what one row is and whether its key is unique, coded missing values, row counts before and after, the numerator and denominator of each rate, and the N a model used. It reports problems and does not fix them.
 - The LLM-measurement module: versioned prompts, codebook, gold set, and an evaluation protocol for human agreement.
 - The timestamped analysis plan module: a plan snapshot recorded before analysis, with owner attestation, an optional external registration reference, the frozen commit, and deviations. It cannot by itself establish that outcomes were unseen.
 - The specifications and ML-experiments modules; the weekly digest and scheduled agent reviewers.
